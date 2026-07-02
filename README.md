@@ -1,6 +1,6 @@
 # Mi Primer Proyecto
 
-Este es un proyeto de práctica para aprender a usar Git, GitHub y Pull Requests con ayuda de Claude Code.
+Este es un proyecto de práctica para aprender a usar Git, GitHub y Pull Requests con ayuda de Claude Code.
 
 ## Objetivo
 
